@@ -1,0 +1,27 @@
+{
+  "name": "exam-prep",
+  "version": "2.0.0",
+  "description": "Przejrzysty i szybki panel przygotowania do egzaminów zawodowych INF.03 / E.14 / EE.09 z podglądem kodu i gotowymi paczkami rozwiązań",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "serve": "node server.js",
+    "build:data": "node build-data.js"
+  },
+  "keywords": [
+    "egzaminy-zawodowe",
+    "inf03",
+    "e14",
+    "ee09",
+    "technikum",
+    "php",
+    "sql",
+    "mysql",
+    "javascript",
+    "html5",
+    "css3"
+  ],
+  "author": "kkamilll",
+  "license": "MIT"
+}
